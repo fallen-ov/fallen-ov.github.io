@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="fallen.ov — Python Backend разработчик: Django, FastAPI, Aiogram 3, Telethon, парсеры и десктопные утилиты.">
+  <meta name="theme-color" content="#05070c">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>fallen.ov — Python Backend &amp; Automation Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="fallen.ov — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">fallen<span>.ov</span></span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Основная навигация">
+        <a href="#about">О себе</a>
+        <a href="#stack">Стек</a>
+        <a href="#projects">Проекты</a>
+        <a href="#help">Нужна помощь?</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-sm btn-primary" href="https://t.me/fallen_ov" target="_blank" rel="noopener noreferrer">
+          Telegram
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Открыт к проектам и backend-задачам
+          </div>
+
+          <h1 class="hero-title">
+            Привет, я <span class="gradient-text">fallen.ov</span><br>
+            Python Backend Developer
+          </h1>
+
+          <p class="hero-lead">
+            Проектирую надёжные веб-сервисы на <strong>Django</strong> и <strong>FastAPI</strong>,
+            Telegram-экосистемы на <strong>Aiogram 3</strong> и <strong>Telethon</strong>,
+            быстрые парсеры и кастомные десктопные утилиты с фокусом на чистую архитектуру и безопасность.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">
+              Смотреть проекты
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="btn btn-glass" href="#help">Обсудить задачу</a>
+            <a class="btn btn-ghost" href="https://github.com/fallen-ov" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+
+        <aside class="hero-card glass-card reveal" aria-label="Профиль разработчика">
+          <div class="terminal-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="terminal-title">fallen_ov :: profile.py</span>
+          </div>
+          <pre class="code-preview"><code><span class="c-kw">class</span> <span class="c-cls">Developer</span>:
+    handle = <span class="c-str">"fallen.ov"</span>
+    role   = <span class="c-str">"Python Backend"</span>
+    core   = [
+        <span class="c-str">"Django"</span>, <span class="c-str">"FastAPI"</span>,
+        <span class="c-str">"Aiogram 3"</span>, <span class="c-str">"Telethon"</span>,
+    ]
+    focus  = [
+        <span class="c-str">"Web API &amp; DB"</span>,
+        <span class="c-str">"Parsers &amp; Bots"</span>,
+        <span class="c-str">"Desktop Utilities"</span>,
+    ]
+    tg     = <span class="c-str">"@fallen_ov"</span></code></pre>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-val">5+</span>
+              <span class="metric-lbl">ключевых проектов</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">Async</span>
+              <span class="metric-lbl">FastAPI &amp; Aiogram 3</span>
+            </div>
+            <div class="metric">
+              <span class="metric-val">Sec</span>
+              <span class="metric-lbl">OAuth2 · JWT · CSP</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT & STACK -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 / О себе и стек</span>
+          <h2>Инженерный подход без лишнего шума</h2>
+          <p>
+            Собираю проекты под ключ: от схемы базы данных и асинхронного API до интеграции с Telegram,
+            парсинга данных, защиты секретов и деплоя в Docker.
+          </p>
+        </div>
+
+        <div class="about-grid" id="stack">
+          <article class="glass-card stack-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><circle cx="6" cy="6.5" r="1"/><circle cx="6" cy="17.5" r="1"/></svg>
+            </div>
+            <h3>Web Backend</h3>
+            <p>Масштабируемые веб-приложения, админ-панели, корзины, заказы, авторизация и REST API.</p>
+            <div class="tags">
+              <span>Python 3.12</span>
+              <span>Django</span>
+              <span>FastAPI</span>
+              <span>Flask</span>
+              <span>Uvicorn / Gunicorn</span>
+              <span>Docker</span>
+            </div>
+          </article>
+
+          <article class="glass-card stack-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </div>
+            <h3>Telegram &amp; Парсеры</h3>
+            <p>Боты со сложной FSM-логикой, userbot-парсеры чатов, мониторинг и автоматизация рутины.</p>
+            <div class="tags">
+              <span>Aiogram 3</span>
+              <span>Telethon</span>
+              <span>AsyncIO</span>
+              <span>Playwright</span>
+              <span>BeautifulSoup4</span>
+              <span>httpx / aiohttp</span>
+            </div>
+          </article>
+
+          <article class="glass-card stack-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+            </div>
+            <h3>Данные и безопасность</h3>
+            <p>Проектирование БД, миграции, безопасное хранение секретов, OAuth2, JWT и защита от атак.</p>
+            <div class="tags">
+              <span>PostgreSQL</span>
+              <span>SQLite</span>
+              <span>SQLAlchemy 2</span>
+              <span>OAuth2 / JWT</span>
+              <span>bcrypt / PBKDF2</span>
+              <span>CSRF &amp; CSP</span>
+            </div>
+          </article>
+
+          <article class="glass-card stack-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8"/><path d="M12 16v4"/></svg>
+            </div>
+            <h3>Десктопные утилиты</h3>
+            <p>Быстрые нативные и Python GUI-приложения для Windows с кастомным интерфейсом и низкой нагрузкой на RAM.</p>
+            <div class="tags">
+              <span>Rust</span>
+              <span>Tauri v2</span>
+              <span>WebView2</span>
+              <span>CustomTkinter</span>
+              <span>Tkinter</span>
+              <span>Windows API</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="eyebrow">02 / Портфолио</span>
+            <h2>Избранные проекты</h2>
+            <p>Реальные приложения с чистой структурой, вынесенными в <code>.env</code> секретами и готовой документацией.</p>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Фильтр проектов">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">Все (5)</button>
+            <button class="filter-btn" type="button" data-filter="web" role="tab" aria-selected="false">Web Backend</button>
+            <button class="filter-btn" type="button" data-filter="bot" role="tab" aria-selected="false">Telegram</button>
+            <button class="filter-btn" type="button" data-filter="desktop" role="tab" aria-selected="false">Desktop</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. Kuro Browser -->
+          <article class="glass-card project-card project-featured reveal" data-category="desktop">
+            <div class="project-top">
+              <span class="project-badge badge-accent">Flagship · Desktop</span>
+              <span class="project-lang">Rust + Tauri v2</span>
+            </div>
+            <h3>Браузер Куро (Kuro Browser)</h3>
+            <p>
+              Быстрый монохромный десктопный браузер для Windows x64 с тёмной отрисовкой без белых вспышек,
+              встроенным AdBlock, VirusTotal Guard, AI-чатом, группами вкладок, Spotlight-поиском (<code>Ctrl+K</code>),
+              7 прозрачными desktop-интро и 5-уровневой оптимизацией RAM.
+            </p>
+            <ul class="project-highlights">
+              <li>Нативный WebView2 + шифрование ключей через Windows DPAPI &amp; AES-256-GCM</li>
+              <li>Потребление памяти снижено до ~200 МБ благодаря автосну неактивных вкладок</li>
+              <li>Автообновление через GitHub Releases с проверкой SHA-256</li>
+            </ul>
+            <div class="tags">
+              <span>Rust</span>
+              <span>Tauri v2</span>
+              <span>WebView2</span>
+              <span>SQLite</span>
+              <span>VirusTotal API</span>
+            </div>
+            <div class="project-footer">
+              <a class="project-link" href="https://github.com/fallen-ov/kuro-browser" target="_blank" rel="noopener noreferrer">
+                <span>github.com/fallen-ov/kuro-browser</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. RigForge -->
+          <article class="glass-card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-badge">E-Commerce</span>
+              <span class="project-lang">Django</span>
+            </div>
+            <h3>RigForge</h3>
+            <p>
+              Интернет-магазин компьютерных комплектующих с каталогом, спецификациями и галереей товаров,
+              сессионной корзиной, оформлением заказов, личным кабинетом, Google OAuth2 и современной админкой Unfold.
+            </p>
+            <div class="tags">
+              <span>Python</span>
+              <span>Django</span>
+              <span>django-allauth</span>
+              <span>Unfold</span>
+              <span>Docker</span>
+            </div>
+            <div class="project-footer">
+              <a class="project-link" href="https://github.com/fallen-ov/rigforge" target="_blank" rel="noopener noreferrer">
+                <span>github.com/fallen-ov/rigforge</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. ServiceHub -->
+          <article class="glass-card project-card reveal" data-category="web bot">
+            <div class="project-top">
+              <span class="project-badge">Web + Telegram Bot</span>
+              <span class="project-lang">FastAPI + Aiogram 3</span>
+            </div>
+            <h3>ServiceHub</h3>
+            <p>
+              Асинхронная платформа сервисного центра: подача заявок на ремонт с фото, кабинет мастера,
+              генерация гарантийных талонов на 180 дней и Telegram-бот с мгновенными уведомлениями о смене статуса.
+            </p>
+            <div class="tags">
+              <span>FastAPI</span>
+              <span>SQLAlchemy Async</span>
+              <span>PostgreSQL</span>
+              <span>Aiogram 3</span>
+              <span>JWT</span>
+            </div>
+            <div class="project-footer">
+              <a class="project-link" href="https://github.com/fallen-ov/servicehub" target="_blank" rel="noopener noreferrer">
+                <span>github.com/fallen-ov/servicehub</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. Бриз & Бриж -->
+          <article class="glass-card project-card reveal" data-category="web">
+            <div class="project-top">
+              <span class="project-badge">Restaurant Web App</span>
+              <span class="project-lang">Flask + PostgreSQL</span>
+            </div>
+            <h3>Бриз &amp; Бриж</h3>
+            <p>
+              Онлайн-ресторан морепродуктов: интерактивное меню, корзина и история заказов (JSONB),
+              бронирование столиков с контролем доступности, админ-панель и защита через CSRF-токены и строгий CSP с nonce.
+            </p>
+            <div class="tags">
+              <span>Flask</span>
+              <span>Flask-Login</span>
+              <span>SQLAlchemy</span>
+              <span>PostgreSQL</span>
+              <span>bcrypt</span>
+            </div>
+            <div class="project-footer">
+              <a class="project-link" href="https://github.com/fallen-ov/briz-and-brizh" target="_blank" rel="noopener noreferrer">
+                <span>github.com/fallen-ov/briz-and-brizh</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. ТГ RPG-бот -->
+          <article class="glass-card project-card reveal" data-category="bot">
+            <div class="project-top">
+              <span class="project-badge">Telegram Game</span>
+              <span class="project-lang">Aiogram 3 + SQLite</span>
+            </div>
+            <h3>ТГ RPG-бот</h3>
+            <p>
+              Интерактивная RPG-игра прямо в Telegram: пошаговые сражения с мобами и боссами,
+              система прокачки уровней и характеристик, инвентарь с артефактами, квесты и сохранение состояния игроков.
+            </p>
+            <div class="tags">
+              <span>Python</span>
+              <span>Aiogram 3</span>
+              <span>FSM</span>
+              <span>SQLite</span>
+              <span>AsyncIO</span>
+            </div>
+            <div class="project-footer">
+              <a class="project-link" href="https://github.com/fallen-ov/tg-rpg-bot" target="_blank" rel="noopener noreferrer">
+                <span>github.com/fallen-ov/tg-rpg-bot</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEED HELP -->
+    <section class="section" id="help">
+      <div class="container">
+        <div class="help-panel glass-card reveal">
+          <div class="help-header">
+            <span class="eyebrow">03 / Нужна помощь?</span>
+            <h2>Помогу запустить ваш проект или автоматизировать рутину</h2>
+            <p>
+              Беру в работу как новые сервисы с нуля, так и доработку, оптимизацию и очистку существующего кода.
+              Отвечаю быстро, работаю прозрачно и довожу до рабочего результата.
+            </p>
+          </div>
+
+          <div class="help-grid">
+            <div class="help-item">
+              <span class="help-num">01</span>
+              <h3>Telegram-боты на Aiogram 3</h3>
+              <p>Магазины, приём заявок, уведомления, CRM-связки, игровые и сервисные боты с базой данных.</p>
+            </div>
+            <div class="help-item">
+              <span class="help-num">02</span>
+              <h3>Парсеры и Telethon-автоматизация</h3>
+              <p>Сбор и фильтрация данных с сайтов и Telegram-каналов, мониторинг цен, лид-парсеры и экспорт.</p>
+            </div>
+            <div class="help-item">
+              <span class="help-num">03</span>
+              <h3>Backend на Django / FastAPI</h3>
+              <p>Личные кабинеты, REST API, роли пользователей, OAuth2/JWT, интеграция БД и упаковка в Docker.</p>
+            </div>
+            <div class="help-item">
+              <span class="help-num">04</span>
+              <h3>Десктопные утилиты и аудит</h3>
+              <p>Удобные GUI-инструменты для Windows, рефакторинг, вынос секретов, оптимизация памяти и скорости.</p>
+            </div>
+          </div>
+
+          <div class="help-cta">
+            <a class="btn btn-primary" href="https://t.me/fallen_ov" target="_blank" rel="noopener noreferrer">
+              Написать в Telegram (@fallen_ov)
+            </a>
+            <a class="btn btn-glass" href="mailto:vx.fallen@proton.me?subject=Project%20inquiry%20for%20fallen.ov">
+              Отправить письмо на почту
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 / Контакты</span>
+          <h2>Связаться со мной</h2>
+          <p>Самый быстрый способ обсудить задачу — написать в Telegram. Для ТЗ и документов — защищённая почта Proton.</p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="glass-card contact-card reveal">
+            <div class="contact-meta">
+              <span class="contact-label">Telegram</span>
+              <a class="contact-value" href="https://t.me/fallen_ov" target="_blank" rel="noopener noreferrer">@fallen_ov</a>
+              <span class="contact-hint">Быстрый ответ по задачам и консультациям</span>
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-sm btn-primary" href="https://t.me/fallen_ov" target="_blank" rel="noopener noreferrer">Открыть</a>
+              <button class="btn btn-sm btn-glass copy-btn" type="button" data-copy="@fallen_ov">Копировать</button>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card reveal">
+            <div class="contact-meta">
+              <span class="contact-label">Email (Proton)</span>
+              <a class="contact-value" href="mailto:vx.fallen@proton.me">vx.fallen@proton.me</a>
+              <span class="contact-hint">Для подробного ТЗ, файлов и предложений</span>
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-sm btn-primary" href="mailto:vx.fallen@proton.me">Написать</a>
+              <button class="btn btn-sm btn-glass copy-btn" type="button" data-copy="vx.fallen@proton.me">Копировать</button>
+            </div>
+          </div>
+
+          <div class="glass-card contact-card reveal">
+            <div class="contact-meta">
+              <span class="contact-label">GitHub</span>
+              <a class="contact-value" href="https://github.com/fallen-ov" target="_blank" rel="noopener noreferrer">github.com/fallen-ov</a>
+              <span class="contact-hint">Исходный код проектов и релизы</span>
+            </div>
+            <div class="contact-actions">
+              <a class="btn btn-sm btn-primary" href="https://github.com/fallen-ov" target="_blank" rel="noopener noreferrer">Профиль ↗</a>
+              <button class="btn btn-sm btn-glass copy-btn" type="button" data-copy="https://github.com/fallen-ov">Копировать</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> fallen.ov — Python Backend Developer</span>
+      <span class="footer-note">Dark Glassmorphism · Built with clean HTML/CSS/JS</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

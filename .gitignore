@@ -1,0 +1,28 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Virtual environments & dependencies
+.venv/
+venv/
+env/
+node_modules/
+
+# Sessions, databases & logs
+*.session
+*.session-journal
+*.db
+*.sqlite3
+*.log
+
+# Python, build & IDE caches
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+dist/
+build/
+*.egg-info/
+.DS_Store
+Thumbs.db
